@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Mes Dépenses</string>
+    <string name="total_du_mois">Total du mois</string>
+    <string name="aucune_depense">Aucune dépense pour le moment.\nAppuyez sur + pour en ajouter.</string>
+    <string name="btn_resume">Résumé</string>
+    <string name="btn_budget">Budget</string>
+    <string name="nouvelle_depense">Nouvelle dépense</string>
+    <string name="modifier_depense">Modifier la dépense</string>
+    <string name="hint_montant">Montant (DT)</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_note">Note (facultatif)</string>
+    <string name="label_categorie">Catégorie</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="erreur_montant">Entrez un montant valide supérieur à 0</string>
+    <string name="depense_enregistree">Dépense enregistrée</string>
+    <string name="depense_supprimee">Dépense supprimée</string>
+    <string name="supprimer_titre">Supprimer cette dépense ?</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+    <string name="valider">Valider</string>
+    <string name="budget_titre">Budget mensuel (DT)</string>
+    <string name="budget_non_defini">Aucun budget défini</string>
+    <string name="budget_ok">Budget : %1$s DT — reste %2$s DT</string>
+    <string name="budget_depasse">⚠ Dépassé de %1$s DT (Budget : %2$s DT)</string>
+    <string name="titre_resume">Résumé du mois</string>
+    <string name="aucune_donnee">Aucune dépense ce mois-ci.</string>
+    <string name="depenses_recentes">Dépenses récentes</string>
+    <string name="titre_conseil_du_jour">Conseil d\'économie du jour 💡</string>
+    <string name="conseil_chargement">Chargement du conseil du jour...</string>
+    <string name="conseil_defaut">« Économisez avant de dépenser, ne dépensez pas ce qu\'il vous reste après avoir économisé. » — Benjamin Franklin</string>
+
+    <string-array name="categories">
+        <item>Alimentation</item>
+        <item>Transport</item>
+        <item>Logement</item>
+        <item>Loisirs</item>
+        <item>Études</item>
+        <item>Santé</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
